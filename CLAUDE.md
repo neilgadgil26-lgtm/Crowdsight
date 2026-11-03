@@ -12,7 +12,7 @@ Crowdsight is a private market lab for founders. It is a calibrated synthetic ma
 - **One persistent crowd per company.** Personas are seeded once and reused, so every test compares with the last.
 - **Scale on demand:** Pulse 1K, Panel 10K, Census 100K, Atlas 1M, Depth 20–50 interviewed personas.
 - **Calibrated:** real outcomes (CTR, conversion, churn) map crowd scores to real metrics. That outcome data is the moat.
-- **Exclusive:** invite-only cohorts of 50, priced Founder £490/mo, Studio £2,500/mo, Fund from £25k/yr.
+- **Pricing:** self-serve plans for founders and small teams at $49–199/mo, priced by simulation runs; annual contracts for agencies and brand teams at $24k–60k/yr, with team seats and calibration on their own campaign data.
 
 ## 2. Non-negotiable rules
 

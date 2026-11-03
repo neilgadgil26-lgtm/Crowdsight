@@ -12,7 +12,7 @@
 - **End to end:** finding the idea, naming, pricing, ads, launch, feature priorities, churn and the fundraise all run on the same crowd, so results compound.
 - **Scale on demand:** 1,000 to 1,000,000 personas. Cheap models give breadth, strong models give depth.
 - **Calibrated:** real customer outcomes map crowd scores to real numbers. That outcome dataset is the moat.
-- **Exclusive:** invite-only, capped cohorts, priced like a research firm.
+- **Two kinds of buyer:** founders and small teams self-serve first; agencies and brand teams follow on annual contracts.
 
 | Buyer | Job | Willingness to pay |
 |---|---|---|
@@ -61,24 +61,21 @@ At 1,000 personas the target-customer segment is about 220 people, which means a
 | Monitor | Connects real data | Forecast vs reality, drift, feature prioritisation, churn fixes |
 | Pitch Room | Rehearses the raise | Investor personas from real fund theses; objections and slide scores |
 
-**Gem allocation:** each gem is offered to one member. If they claim it, it's hidden from the rest of the cohort for 90 days.
+**Gem allocation:** each gem is offered to one member. If they claim it, it's hidden from other members for 90 days.
 
-## Exclusivity and pricing
+## Pricing
 
-| Tier | Price | Seats | Includes |
+| Plan | Price | Seats | Includes |
 |---|---|---|---|
-| Founder | £490/mo | 1 | 30 Panel runs, Interviews, Pricing Studio, monthly Gem Report |
-| Studio | £2,500/mo | 5 | Census runs, weekly Gem Report with first claim, Launch Room, Pitch Room |
-| Fund / Enterprise | from £25k/yr | custom | Portfolio access, Atlas runs, calibrated metrics |
-| Credits | £250 per Atlas run | — | Million-persona market maps |
+| Starter | $49/mo | 1 | Pulse runs (1,000 personas), ad and price tests, optimiser loop |
+| Growth | $199/mo | 3 | More runs, Panel tier (10,000), Interviews, Pricing Studio |
+| Agency / Brand | $24k–60k/yr | team | High run volume, team seats, calibration on their own campaign data, backtesting |
 
 **How access works:**
-- Application plus a call; cohorts of 50 each quarter.
-- Two referral invites per member.
-- 20% off for sharing outcomes.
-- First 15 founders free for 6 weeks in exchange for outcome data.
+- Closed beta: first 10 founders free in exchange for outcome data (real CTR and conversion after launch), which feeds calibration.
+- 20% off for customers who keep sharing outcomes.
 
-At 50 members (40 Founder, 10 Studio), that's about £44.6k MRR. Token cost at full usage is roughly £2–3k a month, around 5% of revenue.
+Rough size: 10,000 small teams at $150/mo is about $18M ARR; 1,000 agencies and brands at $50k/yr is about $50M ARR. Token cost for a Pulse run is about $0.10, so gross margin stays high on every plan.
 
 ## Architecture and audit fixes
 
